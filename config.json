@@ -1,0 +1,5 @@
+{
+  "interval": 5,
+  "output": "metrics.jsonl",
+  "max_size_bytes": 10485760
+}
