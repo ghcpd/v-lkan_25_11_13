@@ -1,0 +1,9 @@
+{
+  "collection_interval_seconds": 5,
+  "output_dir": "data",
+  "max_file_size_mb": 10,
+  "report_window_minutes": 5,
+  "enable_logging": true,
+  "log_level": "INFO",
+  "log_file": "metrics_collector.log"
+}

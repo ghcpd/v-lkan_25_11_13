@@ -1,0 +1,48 @@
+{
+  "generated_at": "2025-11-13T15:32:21.304660",
+  "record_count": 3,
+  "window_minutes": 5,
+  "cpu": {
+    "avg": 12.37,
+    "min": 9.8,
+    "max": 14.5
+  },
+  "memory": {
+    "avg_used": 24034444629.0,
+    "max_used": 24086446080,
+    "min_available": 18570743808,
+    "avg_available": 18622745259.0
+  },
+  "disk": {
+    "C:\\": {
+      "avg_used": 222312633685.0,
+      "avg_free": 46122818219.0
+    },
+    "D:\\": {
+      "avg_used": 207808694955.0,
+      "avg_free": 34205787477.0
+    }
+  },
+  "network": {
+    "Ethernet 3": {
+      "bytes_sent": 118086,
+      "bytes_recv": 2449839
+    },
+    "Ethernet": {
+      "bytes_sent": 212009,
+      "bytes_recv": 2648097
+    },
+    "Loopback Pseudo-Interface 1": {
+      "bytes_sent": 0,
+      "bytes_recv": 0
+    },
+    "vEthernet (Default Switch)": {
+      "bytes_sent": 0,
+      "bytes_recv": 0
+    },
+    "vEthernet (WSL (Hyper-V firewall))": {
+      "bytes_sent": 0,
+      "bytes_recv": 0
+    }
+  }
+}
