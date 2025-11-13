@@ -1,0 +1,6 @@
+psutil>=5.9.0
+pytest>=7.0.0
+
+# Optional utilities
+# pytest-json-report to get JSON reports from pytest if desired
+# pytest-json-report>=3.4.0
