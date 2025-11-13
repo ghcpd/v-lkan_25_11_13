@@ -1,0 +1,68 @@
+{
+  "window_start": 1763024538,
+  "window_end": 1763024548,
+  "cpu": {
+    "average": 22.53,
+    "per_core_average": [
+      11.37,
+      40.47,
+      46.03,
+      8.73,
+      8.67,
+      7.43,
+      7.23,
+      41.27,
+      37.27,
+      3.23,
+      6.0,
+      38.2,
+      9.03,
+      43.57,
+      43.3,
+      8.6
+    ]
+  },
+  "memory": {
+    "used": 25604246186.67,
+    "available": 17052943701.33,
+    "free": 17052943701.33,
+    "total": 42657189888.0
+  },
+  "disk": {
+    "C:\\": {
+      "total": 268435451904.0,
+      "used": 222691580586.67,
+      "free": 45743871317.33,
+      "count": 3
+    },
+    "D:\\": {
+      "total": 242014482432.0,
+      "used": 208050117290.67,
+      "free": 33964365141.33,
+      "count": 3
+    }
+  },
+  "network": {
+    "Ethernet 3": {
+      "bytes_sent_delta": 65864,
+      "bytes_recv_delta": 85714
+    },
+    "Ethernet": {
+      "bytes_sent_delta": 98342,
+      "bytes_recv_delta": 358062
+    },
+    "Loopback Pseudo-Interface 1": {
+      "bytes_sent_delta": 0,
+      "bytes_recv_delta": 0
+    },
+    "vEthernet (Default Switch)": {
+      "bytes_sent_delta": 0,
+      "bytes_recv_delta": 0
+    },
+    "vEthernet (WSL (Hyper-V firewall))": {
+      "bytes_sent_delta": 14880,
+      "bytes_recv_delta": 15463
+    }
+  },
+  "entries": 3
+}

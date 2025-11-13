@@ -1,0 +1,12 @@
+{
+  "collector": {
+    "interval_seconds": 5,
+    "output_dir": "data",
+    "jsonl_filename": "metrics.jsonl",
+    "max_file_size_mb": 10
+  },
+  "reporter": {
+    "window_entries": 20,
+    "summary_file": "data/summary.json"
+  }
+}
