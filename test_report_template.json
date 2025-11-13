@@ -1,0 +1,170 @@
+{
+  "test_suite": "System Metrics Collection Framework",
+  "test_execution": {
+    "date": "",
+    "duration_seconds": 0,
+    "environment": {
+      "python_version": "",
+      "os": "",
+      "platform": ""
+    }
+  },
+  "test_summary": {
+    "total_tests": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "test_results": {
+    "unit_tests": {
+      "metrics_collector": {
+        "test_collector_initialization": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_get_cpu_metrics": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_get_memory_metrics": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_get_disk_metrics": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_get_network_metrics": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_collect_all_metrics": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        }
+      },
+      "storage_manager": {
+        "test_storage_initialization": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_write_single_metric": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_write_metric_creates_valid_jsonl": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_write_multiple_metrics": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_read_jsonl": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_list_files": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        }
+      },
+      "report_generator": {
+        "test_reporter_initialization": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_aggregate_empty_metrics": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_aggregate_single_metric": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_aggregate_multiple_metrics": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_aggregate_cpu_stats": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        },
+        "test_generate_report_file": {
+          "status": "PENDING",
+          "duration_seconds": 0,
+          "error": null
+        }
+      }
+    },
+    "integration_tests": {
+      "test_full_collection_pipeline": {
+        "status": "PENDING",
+        "duration_seconds": 0,
+        "error": null
+      },
+      "test_collection_to_report_pipeline": {
+        "status": "PENDING",
+        "duration_seconds": 0,
+        "error": null
+      }
+    }
+  },
+  "data_integrity_checks": {
+    "jsonl_format_validation": {
+      "status": "PENDING",
+      "details": "Validates JSONL files contain valid JSON records"
+    },
+    "timestamp_validation": {
+      "status": "PENDING",
+      "details": "Ensures all records have valid timestamps"
+    },
+    "metric_completeness": {
+      "status": "PENDING",
+      "details": "Verifies all expected metrics are present"
+    },
+    "metric_value_ranges": {
+      "status": "PENDING",
+      "details": "Validates metric values are within expected ranges"
+    }
+  },
+  "coverage": {
+    "modules": {
+      "collector.py": {
+        "coverage_percent": 0,
+        "lines_covered": 0,
+        "lines_total": 0
+      },
+      "storage.py": {
+        "coverage_percent": 0,
+        "lines_covered": 0,
+        "lines_total": 0
+      },
+      "reporter.py": {
+        "coverage_percent": 0,
+        "lines_covered": 0,
+        "lines_total": 0
+      }
+    },
+    "total_coverage_percent": 0
+  },
+  "notes": "Test report generated for System Metrics Collection Framework"
+}
